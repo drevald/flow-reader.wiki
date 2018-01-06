@@ -1,2 +1,3 @@
-![Re-Flowed](https://github.com/Oudun/flow-reader/blob/master/docs/Flowed.png?raw=true){:height="36px" width="36px"}
-Welcome to the flow-reader wiki!
+<img src="https://github.com/Oudun/flow-reader/blob/master/docs/Zoomed.png" width="240" height="400" />
+<img src="https://github.com/Oudun/flow-reader/blob/master/docs/Scrolled.png" width="300" height="400" />
+<img src="https://github.com/Oudun/flow-reader/blob/master/docs/Flowed.png" width="300" height="400" />
