@@ -10,13 +10,14 @@ Suggested solution is to recognise text glyphs and reflow them into given device
 <img src="https://github.com/Oudun/flow-reader/blob/master/docs/Flowed.png" width="240" height="400" /><br/><br/>
 # Proposed Algorithm
 1. Do some image pre-processing: binarise the image, invert, find all connected components of pixels
-2. Make a histogram of the component hights
+2. Make a histogram of the component heights
 3. Filter out components which are bigger than some threshold
 4. Create an empty graph
-5. Connect all the components horizontally so that left component is connected to a component immediately to the right
+5. Connect all the components horizontally so that left component is connected to a component immediately to the right, if nothing is to the right, no connection should be made
 6. Find all connected components in that graph, they will represent the text lines
-7. Each line will contain pixel connected components
+7. Each text line will contain connected pixel components
 8. Find bounding rectangle for each pixel component
 7. Make a histogram of the upper and lower coordinates of that rectangle
 8. Maximums of the histogram will show us the upper and lower baselines
 9. Split each line using the whitespace between words.
+10. Reflow can now be made using found word rectangles.
