@@ -12,15 +12,15 @@ Suggested solution is to recognise text glyphs and reflow them into given device
 1. Do some image pre-processing: binarise the image, invert, find all connected components of pixels
 2. Use recursive xy-cut algorithm to segment the image in blocks.
 3. For each block
-1. 2. Make a histogram of the component heights
-1. 3. Filter out components which are bigger than some threshold
-1. 4. Create an empty graph
-1. 5. Connect all the components horizontally so that left component is connected to a component immediately to the right, if nothing is to the right, no connection should be made
-1. 6. Find all connected components in that graph, they will represent the text lines
-1. 7. Each text line will contain connected pixel components
-1. 8. Find bounding rectangle for each pixel component
-1. 7. Make a histogram of the upper and lower coordinates of that rectangle
-1. 8. Maximums of the histogram will show us the upper and lower baselines
-1. 9. Split each line using the whitespace between words.
-1. 10. Produce a list of word rectangles
+1. Make a histogram of the component heights
+1. Filter out components which are bigger than some threshold
+1. Create an empty graph
+1. Connect all the components horizontally so that left component is connected to a component immediately to the right, if nothing is to the right, no connection should be made
+1. Find all connected components in that graph, they will represent the text lines
+1. Each text line will contain connected pixel components
+1. Find bounding rectangle for each pixel component
+1. Make a histogram of the upper and lower coordinates of that rectangle
+1. Maximums of the histogram will show us the upper and lower baselines
+1. Split each line using the whitespace between words.
+1. Produce a list of word rectangles
 4. Reflow can now be made using found word rectangles.
