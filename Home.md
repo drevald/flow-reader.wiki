@@ -27,3 +27,4 @@ Suggested solution is to recognise text glyphs and reflow them into given device
 
 References:
 1. [A modified recursive X-Y cut algorithm for solving block ordering problems](https://www.researchgate.net/publication/224146123_A_modified_recursive_X-Y_cut_algorithm_for_solving_block_ordering_problems)
+2. [The Rectangle Enclosure and Point-Dominance Problems Revisited](https://www.researchgate.net/publication/2627388_The_Rectangle_Enclosure_and_Point-Dominance_Problems_Revisited)
