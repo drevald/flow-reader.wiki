@@ -10,7 +10,7 @@ Suggested solution is to recognise text glyphs and reflow them into given device
 <img src="https://github.com/Oudun/flow-reader/blob/master/docs/Flowed.png" width="240" height="400" /><br/><br/>
 # Proposed Algorithm
 1. Do some image pre-processing: binarise the image, invert, find all connected components of pixels
-2. Use recursive xy-cut algorithm [link to Wikipedia!](https://en.wikipedia.org/wiki/Recursive_X-Y_cut) to segment the image in blocks.
+2. Use recursive [xy-cut algorithm](https://en.wikipedia.org/wiki/Recursive_X-Y_cut) to segment the image in blocks.
 3. For each block
 1. Make a histogram of the component heights
 1. Filter out components which are bigger than some threshold
