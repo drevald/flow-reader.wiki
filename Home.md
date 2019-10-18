@@ -25,7 +25,7 @@ Make a histogram of the component heights
 1. Maximums of the histogram will show us the upper and lower baselines.
 1. Split each line using the whitespace between symbols.
 1. Produce a list of symbol rectangles.
-4. Reflow can now be made using found word rectangles.
+4. Reflow can now be made using found symbol rectangles.
 
 **References**:
 * [A modified recursive X-Y cut algorithm for solving block ordering problems](https://www.researchgate.net/publication/224146123_A_modified_recursive_X-Y_cut_algorithm_for_solving_block_ordering_problems)
