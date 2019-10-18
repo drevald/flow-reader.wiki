@@ -8,7 +8,7 @@ Second approach is to show part of the page and allow user to scroll it to view 
 # Suggested Solution
 Suggested solution is to recognise text glyphs and reflow them into given device screen:<br/><br/>
 <img src="https://github.com/Oudun/flow-reader/blob/master/docs/Flowed.png" width="240" height="400" /><br/><br/>
-# Proposed Algorithm
+# Algorithm Description
 1. Do some image pre-processing: binarise the image, invert, find all connected components of pixels
 2. Use recursive [xy-cut algorithm](https://en.wikipedia.org/wiki/Recursive_X-Y_cut) to segment the image in blocks.
 3. For each block
