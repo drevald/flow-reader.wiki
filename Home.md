@@ -16,7 +16,7 @@ Suggested solution is to recognise text glyphs and reflow them into given device
 1. Remove bounding completely included in larger boxes 
 Make a histogram of the component heights
 1. Filter out components which are bigger than some threshold
-1. Create an empty graph.
+1. Create an empty graph, which will represent a page
 1. Connect all the components horizontally so that left component is connected to a component immediately to the right, if nothing is to the right, no connection should be made.
 1. Find all connected components in that graph, they will represent the text lines.
 1. Each text line will contain connected pixel components.
